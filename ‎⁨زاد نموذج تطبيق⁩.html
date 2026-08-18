@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="theme-color" content="#0F6B4F" />
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADSklEQVR4nO3dzW1kRRSA0R40ewiEPFgOecCaIFgTyGzJg0AIgYXRYMR8qO3+ebfqnbO3VHXrc1muluwP3/706QJf883RC2AucZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRz/8udvn49ewiDi+MdLGfr4Qhx/e92EPl6I43L5Wg36uIjj0h3o48OZ/4Lxlcf/3c8/PnYdU5335rj+YjjtFXLSON563ufs44xxvO+kT9jH6eK45YzP1se54rj9dE/Vx4niuNe5nqePs8Rx3xM9SR/7v3M89CD3fgLZ/OZ49Lf43lfIznE85+Q27mPbOJ55Zrv2sWcczz+tLfvYMI6jzmm/PnaL49gT2qyPreKYcDYT1nAvm7xzDDySDZ5Adrg5BpZxmbqqN1k+jslnMHlt11g7jvnTn7/C/7FwHKvMfZV1/teqcaw18bVW+8WScaw46xXXvF4cK075xXIrX+mdY7nhllWeQJa5ObYp47LOXtaIY5VpXm+JHS0QxxJzfIf5+5oex/wJ3mL47kbHMXx2dzF5j3PjmDy1+xq706FxjJ3Xg8zc77h3jpljeppRTyCzbo6Tl3EZNoFBcYyay4HmzGFKHHMmMsGQaYyIY8gsRpkwk+PjmDCFmQ6fzMFxHL7/4Y6dz5FxKOMaB07pmHcOWbzD859ADrg5lPE+z5/bs+NQxi2ePL2nxqGM2z1zhuM+W3ntJDGN+jzltePfORhLHCRxkMRBEgdJHKSPRy9gB2/6XXSh38/dHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHKTTfSr7+6/f3/LlP/zyx71WMt/p4niEhT6FfxM/VkjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEij/8cbx3JzkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkP4CVi7g78yylg0AAAAASUVORK5CYII=" />
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADSklEQVR4nO3dzW1kRRSA0R40ewiEPFgOecCaIFgTyGzJg0AIgYXRYMR8qO3+ebfqnbO3VHXrc1muluwP3/706QJf883RC2AucZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRz/8udvn49ewiDi+MdLGfr4Qhx/e92EPl6I43L5Wg36uIjj0h3o48OZ/4Lxlcf/3c8/PnYdU5335rj+YjjtFXLSON563ufs44xxvO+kT9jH6eK45YzP1se54rj9dE/Vx4niuNe5nqePs8Rx3xM9SR/7v3M89CD3fgLZ/OZ49Lf43lfIznE85+Q27mPbOJ55Zrv2sWcczz+tLfvYMI6jzmm/PnaL49gT2qyPreKYcDYT1nAvm7xzDDySDZ5Adrg5BpZxmbqqN1k+jslnMHlt11g7jvnTn7/C/7FwHKvMfZV1/teqcaw18bVW+8WScaw46xXXvF4cK075xXIrX+mdY7nhllWeQJa5ObYp47LOXtaIY5VpXm+JHS0QxxJzfIf5+5oex/wJ3mL47kbHMXx2dzF5j3PjmDy1+xq706FxjJ3Xg8zc77h3jpljeppRTyCzbo6Tl3EZNoFBcYyay4HmzGFKHHMmMsGQaYyIY8gsRpkwk+PjmDCFmQ6fzMFxHL7/4Y6dz5FxKOMaB07pmHcOWbzD859ADrg5lPE+z5/bs+NQxi2ePL2nxqGM2z1zhuM+W3ntJDGN+jzltePfORhLHCRxkMRBEgdJHKSPRy9gB2/6XXSh38/dHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHKTTfSr7+6/f3/LlP/zyx71WMt/p4niEhT6FfxM/VkjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEij/8cbx3JzkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkP4CVi7g78yylg0AAAAASUVORK5CYII=" />
+<title>زاد — نموذج تطبيق</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=DM+Mono:wght@400;500&display=swap');
+
+  :root{
+    --bg: #F2EFE8;
+    --surface: #FFFFFF;
+    --primary: #0F6B4F;
+    --primary-dark: #0B4F3A;
+    --primary-tint: #E6F2EC;
+    --gold: #B8892B;
+    --gold-tint: #F6EEDD;
+    --text: #23302A;
+    --text-muted: #74807A;
+    --border: #E7E3D8;
+    --danger: #B0453A;
+    --radius: 20px;
+  }
+  *{ box-sizing: border-box; margin:0; padding:0; }
+  body{
+    font-family:'Tajawal', sans-serif;
+    background: #D9D3C4;
+    min-height:100vh;
+    display:flex; align-items:center; justify-content:center;
+    padding: 28px 12px;
+    color: var(--text);
+  }
+  .stage{ display:flex; flex-direction:column; align-items:center; gap:14px; }
+  .stage-label{ font-family:'DM Mono', monospace; font-size:11px; letter-spacing:.12em; color:#6b6558; text-transform:uppercase; }
+
+  /* ---------- إطار الهاتف ---------- */
+  .phone{
+    width: 375px; height: 812px;
+    background: #000;
+    border-radius: 46px;
+    padding: 12px;
+    box-shadow: 0 30px 60px -20px rgba(15,40,30,.45), 0 0 0 1px rgba(0,0,0,.06);
+    position: relative;
+  }
+  .screen-wrap{
+    width:100%; height:100%;
+    background: var(--bg);
+    border-radius: 34px;
+    overflow:hidden;
+    position:relative;
+  }
+  .notch{
+    position:absolute; top:12px; left:50%; transform:translateX(-50%);
+    width:120px; height:26px; background:#000; border-radius:16px; z-index:50;
+  }
+  .statusbar{
+    height:46px; display:flex; align-items:center; justify-content:space-between;
+    padding: 0 26px; font-family:'DM Mono',monospace; font-size:13px; font-weight:500;
+    position:relative; z-index:5; flex-shrink:0;
+  }
+
+  /* ---------- الشاشات ---------- */
+  .screens{ position:relative; width:100%; height: calc(100% - 46px); }
+  .screen{
+    position:absolute; inset:0;
+    display:flex; flex-direction:column;
+    opacity:0; pointer-events:none;
+    transform: translateX(14px);
+    transition: opacity .28s ease, transform .28s ease;
+  }
+  .screen.active{ opacity:1; pointer-events:auto; transform:translateX(0); }
+
+  .scroll{ flex:1; overflow-y:auto; -ms-overflow-style:none; scrollbar-width:none; }
+  .scroll::-webkit-scrollbar{ display:none; }
+
+  /* ---------- شريط علوي ---------- */
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 8px 18px 14px;
+    flex-shrink:0;
+  }
+  .topbar h1{ font-size:18px; font-weight:700; }
+  .iconbtn{
+    width:38px; height:38px; border-radius:50%;
+    background: var(--surface); border:1px solid var(--border);
+    display:flex; align-items:center; justify-content:center;
+    cursor:pointer; position:relative; flex-shrink:0;
+  }
+  .iconbtn:active{ transform:scale(.94); }
+  .badge{
+    position:absolute; top:-4px; left:-4px;
+    background:var(--gold); color:#fff; font-family:'DM Mono',monospace;
+    font-size:10px; min-width:17px; height:17px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center; padding:0 3px;
+  }
+
+  /* ---------- عام ---------- */
+  .px{ padding-left:18px; padding-right:18px; }
+  .btn{
+    width:100%; padding:15px; border-radius: 14px; border:none;
+    font-family:'Tajawal',sans-serif; font-weight:700; font-size:15px;
+    cursor:pointer; text-align:center; transition:transform .12s ease, opacity .12s ease;
+  }
+  .btn:active{ transform:scale(.98); }
+  .btn-primary{ background: var(--primary); color:#fff; }
+  .btn-ghost{ background: transparent; color: var(--primary); border:1.5px solid var(--primary); }
+  .btn-gold{ background: var(--gold); color:#fff; }
+  .btn:disabled{ opacity:.4; pointer-events:none; }
+
+  .card{ background:var(--surface); border-radius: var(--radius); border:1px solid var(--border); }
+  .muted{ color:var(--text-muted); }
+  .num{ font-family:'DM Mono',monospace; }
+
+  /* ---------- الشعار ---------- */
+  .logo{ font-size:56px; font-weight:900; color:var(--primary); line-height:1; }
+  .tagline{ color: var(--gold); font-weight:700; font-size:15px; margin-top:6px; }
+
+  /* ---------- سبلاش ---------- */
+  #screen-splash{ align-items:center; justify-content:center; text-align:center; gap:10px; background:linear-gradient(180deg,#F2EFE8, #E9E4D6); }
+
+  /* ---------- تعريف (onboarding) ---------- */
+  .onboard-visual{
+    height: 260px; margin: 26px 18px 0; border-radius: 24px;
+    display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden;
+  }
+  .onboard-visual .mono{
+    width:96px; height:96px; border-radius:50%; background:var(--primary);
+    color:#fff; font-size:34px; font-weight:900; display:flex; align-items:center; justify-content:center;
+  }
+  .dots{ display:flex; gap:7px; justify-content:center; margin: 22px 0; }
+  .dot{ width:7px; height:7px; border-radius:50%; background:var(--border); transition:.2s; }
+  .dot.on{ width:22px; border-radius:5px; background:var(--primary); }
+
+  /* ---------- تسجيل الدخول ---------- */
+  .field{
+    background:var(--surface); border:1.5px solid var(--border); border-radius:14px;
+    padding:14px 16px; display:flex; align-items:center; gap:10px; margin-bottom:12px;
+  }
+  .field input{
+    border:none; outline:none; background:transparent; font-family:'Tajawal',sans-serif;
+    font-size:15px; width:100%; text-align:right; color:var(--text);
+  }
+  .field input::placeholder{ color:#a8ada6; }
+  .otp-row{ display:flex; gap:10px; justify-content:center; margin: 22px 0; }
+  .otp-box{
+    width:44px; height:54px; border-radius:12px; border:1.5px solid var(--border);
+    background:var(--surface); display:flex; align-items:center; justify-content:center;
+    font-family:'DM Mono',monospace; font-size:20px; font-weight:500;
+  }
+  .otp-box.filled{ border-color:var(--primary); color:var(--primary); }
+
+  /* ---------- شريط البحث ---------- */
+  .search{
+    display:flex; align-items:center; gap:8px; background:var(--surface);
+    border:1.5px solid var(--border); border-radius:14px; padding:11px 14px; margin: 0 18px 14px;
+  }
+  .search input{ border:none; outline:none; background:transparent; flex:1; font-family:'Tajawal'; font-size:14px; text-align:right; }
+  .search input::placeholder{ color:#a8ada6; }
+
+  /* ---------- تبويبات الفئات ---------- */
+  .chips{ display:flex; gap:8px; padding: 0 18px 16px; overflow-x:auto; }
+  .chip{
+    flex-shrink:0; padding:8px 16px; border-radius:20px; font-size:13px; font-weight:700;
+    background: var(--surface); border:1.5px solid var(--border); color:var(--text-muted); white-space:nowrap; cursor:pointer;
+  }
+  .chip.on{ background: var(--primary); border-color:var(--primary); color:#fff; }
+
+  .section-head{ display:flex; align-items:center; justify-content:space-between; padding: 4px 18px 12px; }
+  .section-head h2{ font-size:16px; font-weight:700; }
+  .section-head .more{ font-size:12px; color:var(--primary); font-weight:700; cursor:pointer; }
+
+  /* ---------- بطاقات المتاجر (شريط أفقي) ---------- */
+  .stores-row{ display:flex; gap:12px; padding:0 18px 22px; overflow-x:auto; }
+  .store-card{
+    flex-shrink:0; width:132px; text-align:center; cursor:pointer;
+  }
+  .mono-badge{
+    width:64px; height:64px; border-radius:50%; margin:0 auto 8px;
+    display:flex; align-items:center; justify-content:center;
+    color:#fff; font-weight:900; font-size:22px;
+  }
+  .store-card .name{ font-size:12.5px; font-weight:700; line-height:1.35; }
+  .store-card .cat{ font-size:10.5px; color:var(--text-muted); margin-top:2px; }
+  .verified{
+    display:inline-flex; align-items:center; gap:3px; font-size:9.5px; color:var(--primary);
+    background:var(--primary-tint); padding:2px 7px; border-radius:20px; margin-top:5px; font-weight:700;
+  }
+
+  /* ---------- شبكة المنتجات ---------- */
+  .grid{ display:grid; grid-template-columns:1fr 1fr; gap:12px; padding: 0 18px 18px; }
+  .product-card{ cursor:pointer; overflow:hidden; }
+  .product-thumb{
+    height:110px; display:flex; align-items:center; justify-content:center; font-size:30px;
+    border-bottom:1px solid var(--border);
+  }
+  .product-info{ padding:10px 12px 12px; }
+  .product-info .pname{ font-size:12.5px; font-weight:700; line-height:1.4; min-height:34px; }
+  .product-info .pstore{ font-size:10.5px; color:var(--text-muted); margin:3px 0 7px; }
+  .price-row{ display:flex; align-items:center; justify-content:space-between; }
+  .price{ font-family:'DM Mono',monospace; font-weight:700; color:var(--primary); font-size:13px; }
+  .addbtn{
+    width:26px; height:26px; border-radius:50%; background:var(--primary); color:#fff;
+    display:flex; align-items:center; justify-content:center; border:none; cursor:pointer; font-size:16px;
+  }
+
+  /* ---------- تفاصيل المنتج ---------- */
+  .product-hero{
+    height:280px; display:flex; align-items:center; justify-content:center; font-size:80px; flex-shrink:0;
+  }
+  .qty-stepper{ display:flex; align-items:center; gap:14px; }
+  .qty-stepper button{
+    width:34px; height:34px; border-radius:50%; border:1.5px solid var(--border); background:var(--surface);
+    font-size:16px; cursor:pointer;
+  }
+  .rating{ display:flex; align-items:center; gap:4px; font-size:13px; color:var(--gold); font-weight:700; }
+
+  /* ---------- سلة المشتريات ---------- */
+  .cart-item{ display:flex; gap:12px; padding:14px; align-items:center; }
+  .cart-thumb{
+    width:56px; height:56px; border-radius:12px; flex-shrink:0;
+    display:flex; align-items:center; justify-content:center; font-size:24px;
+  }
+  .cart-mini-stepper{ display:flex; align-items:center; gap:10px; }
+  .cart-mini-stepper button{
+    width:24px; height:24px; border-radius:6px; border:1px solid var(--border); background:var(--surface); cursor:pointer; font-size:13px;
+  }
+  .summary-row{ display:flex; justify-content:space-between; font-size:13.5px; padding:6px 0; }
+
+  /* ---------- شريط سفلي ثابت ---------- */
+  .bottomsheet{
+    border-top:1px solid var(--border); background:var(--surface); padding:14px 18px 18px; flex-shrink:0;
+  }
+
+  /* ---------- شريط التبويب السفلي ---------- */
+  .tabbar{
+    display:flex; border-top:1px solid var(--border); background:var(--surface); flex-shrink:0;
+    padding-bottom: 8px;
+  }
+  .tab{
+    flex:1; display:flex; flex-direction:column; align-items:center; gap:3px;
+    padding:9px 0 2px; cursor:pointer; color:#B3B0A6;
+  }
+  .tab.on{ color:var(--primary); }
+  .tab .tlabel{ font-size:10px; font-weight:700; }
+
+  /* ---------- تأكيد الطلب ---------- */
+  .success-circle{
+    width:88px; height:88px; border-radius:50%; background:var(--primary-tint);
+    display:flex; align-items:center; justify-content:center; margin: 0 auto;
+  }
+  .success-check{
+    width:56px; height:56px; border-radius:50%; background:var(--primary);
+    display:flex; align-items:center; justify-content:center; color:#fff; font-size:26px;
+  }
+
+  /* ---------- قائمة الطلبات ---------- */
+  .order-card{ padding:14px; display:flex; flex-direction:column; gap:8px; }
+  .order-head{ display:flex; justify-content:space-between; align-items:center; }
+  .status-pill{ font-size:10.5px; font-weight:700; padding:4px 10px; border-radius:20px; }
+  .status-progress{ background:var(--gold-tint); color:var(--gold); }
+  .status-delivered{ background:var(--primary-tint); color:var(--primary); }
+
+  /* ---------- لوحة البائع ---------- */
+  .stat-box{ flex:1; padding:14px; text-align:center; }
+  .stat-box .v{ font-family:'DM Mono',monospace; font-size:19px; font-weight:700; color:var(--primary); }
+  .stat-box .l{ font-size:10.5px; color:var(--text-muted); margin-top:3px; }
+  .myproduct-row{ display:flex; align-items:center; gap:12px; padding:12px 14px; }
+  .toggle{
+    width:42px; height:24px; border-radius:20px; background:var(--border); position:relative; cursor:pointer; flex-shrink:0;
+  }
+  .toggle.on{ background:var(--primary); }
+  .toggle .dotb{
+    width:18px; height:18px; border-radius:50%; background:#fff; position:absolute; top:3px; right:3px; transition:.2s;
+  }
+  .toggle.on .dotb{ right:21px; }
+
+  /* ---------- الحساب ---------- */
+  .profile-head{ display:flex; align-items:center; gap:14px; padding: 6px 18px 20px; }
+  .avatar-lg{
+    width:60px; height:60px; border-radius:50%; background:var(--primary); color:#fff;
+    display:flex; align-items:center; justify-content:center; font-size:22px; font-weight:900; flex-shrink:0;
+  }
+  .menu-row{
+    display:flex; align-items:center; justify-content:space-between; padding:15px 18px;
+    border-bottom:1px solid var(--border); cursor:pointer;
+  }
+  .menu-row .left{ display:flex; align-items:center; gap:12px; font-size:14px; font-weight:500; }
+  .menu-ic{
+    width:34px; height:34px; border-radius:10px; background:var(--primary-tint); color:var(--primary);
+    display:flex; align-items:center; justify-content:center; font-size:15px; flex-shrink:0;
+  }
+
+  /* ---------- شارة الوثوق ---------- */
+  .trust-banner{
+    margin:0 18px 16px; background:var(--gold-tint); border-radius:14px; padding:11px 14px;
+    display:flex; align-items:center; gap:10px; font-size:11.5px; color:#8a6a22; font-weight:700;
+  }
+
+  .hint{
+    position:fixed; bottom:14px; left:50%; transform:translateX(-50%);
+    font-family:'DM Mono',monospace; font-size:10.5px; color:#7a746650; text-align:center; width:340px;
+  }
+
+  /* ---------- تتبّع الطلب ---------- */
+  .map-mock{
+    position:relative; height:260px; margin: 0 18px 16px; border-radius:20px; overflow:hidden;
+    background:
+      radial-gradient(circle at 20% 30%, #E4EFE6 0%, transparent 45%),
+      radial-gradient(circle at 80% 70%, #E9E4D3 0%, transparent 45%),
+      #EDEAE0;
+  }
+  .map-mock svg{ position:absolute; inset:0; width:100%; height:100%; }
+  .map-pin{
+    position:absolute; width:34px; height:34px; border-radius:50% 50% 50% 0; transform:rotate(-45deg) translate(-50%,-100%);
+    display:flex; align-items:center; justify-content:center; color:#fff; font-size:14px; box-shadow:0 4px 10px rgba(0,0,0,.18);
+  }
+  .map-pin span{ transform:rotate(45deg); }
+  .driver-dot{
+    position:absolute; width:38px; height:38px; border-radius:50%; background:var(--gold);
+    display:flex; align-items:center; justify-content:center; color:#fff; font-size:17px;
+    box-shadow:0 4px 12px rgba(184,137,43,.5); border:3px solid #fff;
+    animation: pulse 1.8s ease-in-out infinite;
+  }
+  @keyframes pulse{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.08); } }
+  .dist-badge{
+    position:absolute; background:#fff; border:1px solid var(--border); border-radius:20px;
+    padding:6px 12px; font-size:11px; font-weight:700; color:var(--text);
+    box-shadow:0 4px 10px rgba(0,0,0,.08); white-space:nowrap; align-items:center; gap:5px;
+  }
+
+  .eta-banner{
+    margin:0 18px 18px; background:var(--primary); color:#fff; border-radius:16px; padding:16px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .eta-banner .big{ font-family:'DM Mono',monospace; font-size:22px; font-weight:700; }
+  .eta-banner .lbl{ font-size:11px; opacity:.85; margin-top:2px; }
+
+  .timeline{ padding: 4px 18px 18px; }
+  .tstep{ display:flex; gap:12px; }
+  .tstep .col{ display:flex; flex-direction:column; align-items:center; }
+  .tstep .tdot{
+    width:22px; height:22px; border-radius:50%; background:var(--border); color:transparent;
+    display:flex; align-items:center; justify-content:center; font-size:11px; flex-shrink:0;
+  }
+  .tstep.done .tdot{ background:var(--primary); color:#fff; }
+  .tstep.now .tdot{ background:var(--gold); color:#fff; }
+  .tstep .tline{ width:2px; flex:1; background:var(--border); min-height:26px; }
+  .tstep.done .tline{ background:var(--primary); }
+  .tstep .tbody{ padding-bottom:22px; }
+  .tstep .ttitle{ font-size:13px; font-weight:700; }
+  .tstep .ttime{ font-size:11px; color:var(--text-muted); margin-top:2px; }
+
+  .driver-card{ margin: 0 18px 18px; padding:14px; display:flex; align-items:center; gap:12px; }
+  .driver-avatar{
+    width:50px; height:50px; border-radius:50%; background:var(--primary-tint); color:var(--primary);
+    display:flex; align-items:center; justify-content:center; font-size:20px; font-weight:900; flex-shrink:0;
+  }
+  .driver-actions{ display:flex; gap:8px; }
+  .driver-actions .iconbtn{ background:var(--primary-tint); border-color:transparent; color:var(--primary); }
+
+  /* شريط تنقل توضيحي أسفل الهاتف */
+  .devtools{ display:flex; gap:8px; flex-wrap:wrap; justify-content:center; max-width:375px; }
+  .devbtn{
+    font-family:'DM Mono',monospace; font-size:10px; padding:6px 10px; border-radius:8px;
+    background:#fff; border:1px solid #c9c4b4; color:#5c574b; cursor:pointer;
+  }
+  .devbtn:hover{ background:#f5f2e9; }
+
+  /* ---------- وضع الجوال الحقيقي: ملء الشاشة كتطبيق فعلي ---------- */
+  .nav-fab{
+    position:fixed; bottom:16px; left:16px; width:46px; height:46px; border-radius:50%;
+    background:var(--primary); color:#fff; display:none; align-items:center; justify-content:center;
+    font-size:18px; box-shadow:0 6px 18px rgba(15,107,79,.4); z-index:999; border:none; cursor:pointer;
+  }
+  .nav-panel{
+    position:fixed; bottom:72px; left:16px; background:#fff; border-radius:14px; padding:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,.18); display:none; flex-direction:column; gap:6px; z-index:999;
+    max-height:60vh; overflow-y:auto; width:190px;
+  }
+  .nav-panel.open{ display:flex; }
+
+  @media (max-width: 480px){
+    body{ padding:0; background:var(--bg); display:block; min-height:100dvh; }
+    .stage{ gap:0; }
+    .stage-label{ display:none; }
+    .phone{
+      width:100vw; height:100dvh; border-radius:0; padding:0; box-shadow:none; background:var(--bg);
+    }
+    .notch{ display:none; }
+    .screen-wrap{ border-radius:0; height:100dvh; }
+    .statusbar{ display:none; }
+    .screens{ height:100%; }
+    .devtools{ display:none; }
+    .nav-fab{ display:flex; }
+  }
+</style>
+</head>
+<body>
+
+<div class="stage">
+  <div class="stage-label">نموذج تفاعلي — تطبيق زاد</div>
+
+  <div class="phone">
+    <div class="notch"></div>
+    <div class="screen-wrap">
+      <div class="statusbar">
+        <span>9:41</span>
+        <span style="display:flex; gap:5px; align-items:center;">
+          <span class="num">5G</span> ●●●
+        </span>
+      </div>
+
+      <div class="screens">
+
+        <!-- ======= 1) سبلاش ======= -->
+        <div class="screen active" id="screen-splash">
+          <div class="logo">زاد</div>
+          <div class="tagline">من ثقافتنا نبني اقتصادنا</div>
+        </div>
+
+        <!-- ======= 2) تعريف 1 ======= -->
+        <div class="screen" id="screen-ob1">
+          <div class="onboard-visual" style="background:var(--primary-tint);">
+            <div class="mono">🏠</div>
+          </div>
+          <div class="px" style="margin-top:34px; text-align:center;">
+            <h1 style="font-size:21px; font-weight:900;">متجر رقمي لكل أسرة منتجة</h1>
+            <p class="muted" style="margin-top:10px; font-size:13.5px; line-height:1.7;">حوّلي نشاطك من معارض موسمية متقطعة إلى متجر دائم توثّقه شهادة بنك التنمية.</p>
+          </div>
+          <div style="margin-top:auto;" class="px">
+            <div class="dots"><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div>
+            <button class="btn btn-primary" onclick="go('screen-ob2')">التالي</button>
+            <button class="btn" style="color:var(--text-muted); margin-top:8px; font-weight:500;" onclick="go('screen-login')">تخطي</button>
+          </div>
+        </div>
+
+        <!-- ======= 3) تعريف 2 ======= -->
+        <div class="screen" id="screen-ob2">
+          <div class="onboard-visual" style="background:var(--gold-tint);">
+            <div class="mono" style="background:var(--gold);">💳</div>
+          </div>
+          <div class="px" style="margin-top:34px; text-align:center;">
+            <h1 style="font-size:21px; font-weight:900;">دفع وتوصيل بدون تعقيد</h1>
+            <p class="muted" style="margin-top:10px; font-size:13.5px; line-height:1.7;">العميل يدفع إلكترونياً بأمان، وزاد يهتم بالتوصيل — دخلك يوصلك كامل.</p>
+          </div>
+          <div style="margin-top:auto;" class="px">
+            <div class="dots"><div class="dot"></div><div class="dot on"></div><div class="dot"></div></div>
+            <button class="btn btn-primary" onclick="go('screen-ob3')">التالي</button>
+            <button class="btn" style="color:var(--text-muted); margin-top:8px; font-weight:500;" onclick="go('screen-login')">تخطي</button>
+          </div>
+        </div>
+
+        <!-- ======= 4) تعريف 3 ======= -->
+        <div class="screen" id="screen-ob3">
+          <div class="onboard-visual" style="background:var(--primary-tint);">
+            <div class="mono">✓</div>
+          </div>
+          <div class="px" style="margin-top:34px; text-align:center;">
+            <h1 style="font-size:21px; font-weight:900;">موثّقة رسمياً من بنك التنمية</h1>
+            <p class="muted" style="margin-top:10px; font-size:13.5px; line-height:1.7;">شهادتك تربط متجرك بعلامة "موثّق" تبني ثقة العميل من أول زيارة.</p>
+          </div>
+          <div style="margin-top:auto;" class="px">
+            <div class="dots"><div class="dot"></div><div class="dot"></div><div class="dot on"></div></div>
+            <button class="btn btn-primary" onclick="go('screen-login')">ابدئي الآن</button>
+          </div>
+        </div>
+
+        <!-- ======= 5) تسجيل الدخول ======= -->
+        <div class="screen" id="screen-login">
+          <div class="px" style="padding-top:26px;">
+            <div style="font-size:30px; font-weight:900; color:var(--primary);">زاد</div>
+            <h1 style="font-size:22px; margin-top:22px;">أهلاً بك 👋</h1>
+            <p class="muted" style="font-size:13px; margin-top:6px;">أدخلي رقم جوالك للمتابعة</p>
+
+            <div style="margin-top:24px;">
+              <div class="field">
+                <span class="num muted">+966</span>
+                <div style="width:1px; height:18px; background:var(--border);"></div>
+                <input type="text" placeholder="5xxxxxxxx" inputmode="numeric" />
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:auto;" class="px" style="padding-bottom:22px;">
+            <button class="btn btn-primary" onclick="startOtp()">إرسال رمز التحقق</button>
+            <p class="muted" style="text-align:center; font-size:11px; margin-top:14px;">بالمتابعة أنتِ توافقين على الشروط وسياسة الخصوصية</p>
+          </div>
+        </div>
+
+        <!-- ======= 6) رمز التحقق ======= -->
+        <div class="screen" id="screen-otp">
+          <div class="px" style="padding-top:26px;">
+            <div class="iconbtn" onclick="go('screen-login')">→</div>
+            <h1 style="font-size:22px; margin-top:20px;">رمز التحقق</h1>
+            <p class="muted" style="font-size:13px; margin-top:6px;">أرسلنا رمزاً مكوّناً من 4 أرقام إلى <span class="num">966*****89+</span></p>
+            <div class="otp-row">
+              <div class="otp-box filled">•</div>
+              <div class="otp-box filled">•</div>
+              <div class="otp-box filled">•</div>
+              <div class="otp-box"></div>
+            </div>
+            <p style="text-align:center; font-size:12.5px;"><span class="muted">لم يصلك الرمز؟</span> <span style="color:var(--primary); font-weight:700;">إعادة الإرسال</span></p>
+          </div>
+          <div style="margin-top:auto;" class="px">
+            <button class="btn btn-primary" onclick="go('screen-home')">تأكيد ومتابعة</button>
+          </div>
+        </div>
+
+        <!-- ======= 7) الرئيسية ======= -->
+        <div class="screen" id="screen-home">
+          <div class="scroll">
+            <div class="topbar">
+              <div class="iconbtn" onclick="go('screen-profile')">
+                <div style="width:100%; height:100%; border-radius:50%; background:var(--primary); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:900; font-size:14px;">س</div>
+              </div>
+              <div style="text-align:center;">
+                <div class="muted" style="font-size:10.5px;">التوصيل إلى</div>
+                <div style="font-size:12.5px; font-weight:700;">الرياض، حي النرجس</div>
+              </div>
+              <div class="iconbtn" onclick="go('screen-cart')">
+                🛒<span class="badge" id="cart-badge-home">0</span>
+              </div>
+            </div>
+
+            <div class="px" style="padding-bottom:14px;">
+              <h1 style="font-size:19px; font-weight:900; line-height:1.4;">صباح الخير ☀️<br><span style="font-weight:500; font-size:13.5px;" class="muted">اكتشفي منتجات أسر منتجة موثّقة قريبة منك</span></h1>
+            </div>
+
+            <div class="search"><span>🔍</span><input placeholder="ابحثي عن منتج أو متجر..." /></div>
+
+            <div class="chips">
+              <div class="chip on">الكل</div>
+              <div class="chip">مأكولات بيتية</div>
+              <div class="chip">حلويات</div>
+              <div class="chip">قهوة وشاي ومكسرات</div>
+              <div class="chip">بهارات وخلطات شعبية</div>
+              <div class="chip">ألبان وعسل بيتي</div>
+              <div class="chip">أزياء وتطريز</div>
+              <div class="chip">عطور وبخور</div>
+              <div class="chip">حرف يدوية</div>
+            </div>
+
+            <div class="trust-banner">🛡️ جميع المتاجر موثّقة رسمياً من بنك التنمية الاجتماعية</div>
+
+            <div class="section-head"><h2>متاجر مميزة قريبة منك</h2><span class="more" onclick="go('screen-store')">عرض الكل</span></div>
+            <div class="stores-row">
+              <div class="store-card" onclick="go('screen-store')">
+                <div class="mono-badge" style="background:var(--primary);">أ</div>
+                <div class="name">بيت أم سلطان للحلويات</div>
+                <div class="cat">حلويات بيتية</div>
+                <div class="verified">✓ موثّق</div>
+              </div>
+              <div class="store-card" onclick="go('screen-store')">
+                <div class="mono-badge" style="background:var(--gold);">ن</div>
+                <div class="name">مشغل نجود للتطريز</div>
+                <div class="cat">أزياء يدوية</div>
+                <div class="verified">✓ موثّق</div>
+              </div>
+              <div class="store-card" onclick="go('screen-store')">
+                <div class="mono-badge" style="background:#7A5A9E;">ف</div>
+                <div class="name">مطبخ الفل الشعبي</div>
+                <div class="cat">مأكولات بيتية</div>
+                <div class="verified">✓ موثّق</div>
+              </div>
+            </div>
+
+            <div class="section-head"><h2>الأكثر طلباً</h2><span class="more">عرض الكل</span></div>
+            <div class="grid">
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--primary-tint);">🍰</div>
+                <div class="product-info">
+                  <div class="pname">كيك تمر بالقهوة والمكسرات</div>
+                  <div class="pstore">بيت أم سلطان</div>
+                  <div class="price-row"><span class="price">65 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--gold-tint);">🧵</div>
+                <div class="product-info">
+                  <div class="pname">عباءة مطرزة يدوياً</div>
+                  <div class="pstore">مشغل نجود</div>
+                  <div class="price-row"><span class="price">340 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:#F1EBF7;">☕</div>
+                <div class="product-info">
+                  <div class="pname">قهوة عربية مطحونة ١٥٠غ</div>
+                  <div class="pstore">مطبخ الفل</div>
+                  <div class="price-row"><span class="price">38 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--primary-tint);">🍯</div>
+                <div class="product-info">
+                  <div class="pname">معجون تمر بالسمسم</div>
+                  <div class="pstore">بيت أم سلطان</div>
+                  <div class="price-row"><span class="price">28 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-head"><h2>قهوة، شاي ومكسرات</h2><span class="more">عرض الكل</span></div>
+            <div class="grid">
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:#F1EBF7;">☕</div>
+                <div class="product-info">
+                  <div class="pname">قهوة عربية مطحونة بالهيل ١٥٠غ</div>
+                  <div class="pstore">مطبخ الفل</div>
+                  <div class="price-row"><span class="price">38 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--gold-tint);">🍵</div>
+                <div class="product-info">
+                  <div class="pname">شاي كرك بالزعفران والهيل</div>
+                  <div class="pstore">مطبخ الفل</div>
+                  <div class="price-row"><span class="price">22 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--primary-tint);">🥜</div>
+                <div class="product-info">
+                  <div class="pname">مكسرات محمصة مشكّلة ٥٠٠غ</div>
+                  <div class="pstore">بيت أم سلطان</div>
+                  <div class="price-row"><span class="price">55 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:#F1EBF7;">🌰</div>
+                <div class="product-info">
+                  <div class="pname">لوز محمص بالملح</div>
+                  <div class="pstore">مطبخ الفل</div>
+                  <div class="price-row"><span class="price">32 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-head"><h2>بهارات وخلطات شعبية</h2><span class="more">عرض الكل</span></div>
+            <div class="grid">
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--gold-tint);">🌶️</div>
+                <div class="product-info">
+                  <div class="pname">بهار كبسة بيتي مطحون</div>
+                  <div class="pstore">مطبخ الفل</div>
+                  <div class="price-row"><span class="price">18 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--primary-tint);">🫙</div>
+                <div class="product-info">
+                  <div class="pname">خلطة بزار حائلية أصلية</div>
+                  <div class="pstore">مطبخ الفل</div>
+                  <div class="price-row"><span class="price">20 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:#F1EBF7;">🧂</div>
+                <div class="product-info">
+                  <div class="pname">خلطة كركم وزعفران للمندي</div>
+                  <div class="pstore">مطبخ الفل</div>
+                  <div class="price-row"><span class="price">25 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--gold-tint);">🌿</div>
+                <div class="product-info">
+                  <div class="pname">دقة بهارات الشاي النجدي</div>
+                  <div class="pstore">مطبخ الفل</div>
+                  <div class="price-row"><span class="price">15 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-head"><h2>ألبان وعسل بيتي</h2><span class="more">عرض الكل</span></div>
+            <div class="grid">
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--primary-tint);">🍯</div>
+                <div class="product-info">
+                  <div class="pname">عسل سدر طبيعي ٥٠٠غ</div>
+                  <div class="pstore">بيت أم سلطان</div>
+                  <div class="price-row"><span class="price">120 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:#F1EBF7;">🥛</div>
+                <div class="product-info">
+                  <div class="pname">لبن بيتي طازج (١ لتر)</div>
+                  <div class="pstore">مطبخ الفل</div>
+                  <div class="price-row"><span class="price">16 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--gold-tint);">🧈</div>
+                <div class="product-info">
+                  <div class="pname">سمن بلدي بيتي ٤٠٠غ</div>
+                  <div class="pstore">بيت أم سلطان</div>
+                  <div class="price-row"><span class="price">65 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--primary-tint);">🍶</div>
+                <div class="product-info">
+                  <div class="pname">لبنة بيتية مصفّاة</div>
+                  <div class="pstore">مطبخ الفل</div>
+                  <div class="price-row"><span class="price">24 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tabbar">
+            <div class="tab on" onclick="go('screen-home')"><span>🏠</span><span class="tlabel">الرئيسية</span></div>
+            <div class="tab" onclick="go('screen-orders')"><span>📦</span><span class="tlabel">طلباتي</span></div>
+            <div class="tab" onclick="go('screen-seller')"><span>🏪</span><span class="tlabel">متجري</span></div>
+            <div class="tab" onclick="go('screen-profile')"><span>👤</span><span class="tlabel">حسابي</span></div>
+          </div>
+        </div>
+
+        <!-- ======= 8) متجر أسرة ======= -->
+        <div class="screen" id="screen-store">
+          <div class="scroll">
+            <div class="topbar">
+              <div class="iconbtn" onclick="back()">→</div>
+              <h1>متجر الأسرة</h1>
+              <div class="iconbtn" onclick="go('screen-cart')">🛒<span class="badge" id="cart-badge-store">0</span></div>
+            </div>
+            <div class="px" style="text-align:center; padding-top:6px;">
+              <div class="mono-badge" style="background:var(--primary); width:78px; height:78px; font-size:28px; margin:0 auto 10px;">أ</div>
+              <h1 style="font-size:18px;">بيت أم سلطان للحلويات</h1>
+              <div class="verified" style="margin-top:6px;">✓ موثّق من بنك التنمية الاجتماعية</div>
+              <p class="muted" style="font-size:12.5px; margin-top:10px; line-height:1.7;">حلويات بيتية أصيلة، تُحضّر طازجة عند الطلب — الرياض</p>
+              <div class="rating" style="justify-content:center; margin-top:8px;">★★★★★ <span class="muted" style="font-weight:500;">(٤٦٢ تقييم)</span></div>
+            </div>
+            <div class="chips" style="margin-top:16px;">
+              <div class="chip on">الكل</div>
+              <div class="chip">كيك</div>
+              <div class="chip">معجنات</div>
+              <div class="chip">مربى ومعجون</div>
+            </div>
+            <div class="grid">
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--primary-tint);">🍰</div>
+                <div class="product-info"><div class="pname">كيك تمر بالقهوة</div><div class="pstore">بيت أم سلطان</div>
+                  <div class="price-row"><span class="price">65 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--gold-tint);">🥐</div>
+                <div class="product-info"><div class="pname">معجنات جبن وزعتر (١٢ قطعة)</div><div class="pstore">بيت أم سلطان</div>
+                  <div class="price-row"><span class="price">45 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:var(--primary-tint);">🍯</div>
+                <div class="product-info"><div class="pname">معجون تمر بالسمسم</div><div class="pstore">بيت أم سلطان</div>
+                  <div class="price-row"><span class="price">28 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+              <div class="card product-card" onclick="go('screen-product')">
+                <div class="product-thumb" style="background:#F1EBF7;">🧁</div>
+                <div class="product-info"><div class="pname">كب كيك (طقم ٦)</div><div class="pstore">بيت أم سلطان</div>
+                  <div class="price-row"><span class="price">50 ر.س</span><button class="addbtn" onclick="event.stopPropagation(); addToCart();">+</button></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ======= 9) تفاصيل المنتج ======= -->
+        <div class="screen" id="screen-product">
+          <div class="scroll">
+            <div style="position:relative;">
+              <div class="product-hero" style="background:var(--primary-tint);">🍰</div>
+              <div class="iconbtn" style="position:absolute; top:14px; right:16px; background:rgba(255,255,255,.9);" onclick="back()">→</div>
+              <div class="iconbtn" style="position:absolute; top:14px; left:16px; background:rgba(255,255,255,.9);">♡</div>
+            </div>
+            <div class="px" style="padding-top:18px;">
+              <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+                <div>
+                  <h1 style="font-size:19px;">كيك تمر بالقهوة والمكسرات</h1>
+                  <div style="display:flex; align-items:center; gap:6px; margin-top:6px;">
+                    <div class="mono-badge" style="width:20px; height:20px; font-size:10px; background:var(--primary);">أ</div>
+                    <span class="muted" style="font-size:12.5px;">بيت أم سلطان للحلويات</span>
+                  </div>
+                </div>
+                <div class="rating">★ ٤.٩</div>
+              </div>
+
+              <p class="muted" style="font-size:13px; line-height:1.8; margin-top:14px;">كيك إسفنجي طري محضّر بعجينة التمر الطبيعي ومنقوع القهوة العربية، مزيّن بالمكسرات المحمصة. يُحضّر طازجاً عند تأكيد الطلب.</p>
+
+              <div style="display:flex; align-items:center; justify-content:space-between; margin-top:22px;">
+                <span style="font-size:13px; font-weight:700;">الكمية</span>
+                <div class="qty-stepper">
+                  <button onclick="stepQty(-1)">−</button>
+                  <span class="num" id="pqty" style="font-size:15px; font-weight:700; min-width:16px; text-align:center;">1</span>
+                  <button onclick="stepQty(1)">+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bottomsheet" style="display:flex; align-items:center; gap:12px;">
+            <div>
+              <div class="muted" style="font-size:10.5px;">السعر الإجمالي</div>
+              <div class="price" style="font-size:17px;" id="ptotal">65 ر.س</div>
+            </div>
+            <button class="btn btn-primary" style="flex:1;" onclick="addToCart(); go('screen-cart')">أضيفي إلى السلة</button>
+          </div>
+        </div>
+
+        <!-- ======= 10) السلة ======= -->
+        <div class="screen" id="screen-cart">
+          <div class="topbar">
+            <div class="iconbtn" onclick="back()">→</div>
+            <h1>السلة</h1>
+            <div style="width:38px;"></div>
+          </div>
+          <div class="scroll px">
+            <div class="card cart-item">
+              <div class="cart-thumb" style="background:var(--primary-tint);">🍰</div>
+              <div style="flex:1;">
+                <div style="font-size:13px; font-weight:700;">كيك تمر بالقهوة</div>
+                <div class="muted" style="font-size:11px; margin:2px 0 6px;">بيت أم سلطان</div>
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <div class="cart-mini-stepper"><button>−</button><span class="num" style="font-size:12.5px;">1</span><button>+</button></div>
+                  <span class="price" style="font-size:12.5px;">65 ر.س</span>
+                </div>
+              </div>
+            </div>
+            <div style="height:12px;"></div>
+            <div class="card cart-item">
+              <div class="cart-thumb" style="background:#F1EBF7;">☕</div>
+              <div style="flex:1;">
+                <div style="font-size:13px; font-weight:700;">قهوة عربية مطحونة</div>
+                <div class="muted" style="font-size:11px; margin:2px 0 6px;">مطبخ الفل</div>
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <div class="cart-mini-stepper"><button>−</button><span class="num" style="font-size:12.5px;">2</span><button>+</button></div>
+                  <span class="price" style="font-size:12.5px;">76 ر.س</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card" style="margin-top:18px; padding:14px 16px;">
+              <div class="summary-row"><span class="muted">المجموع الفرعي</span><span class="num">141 ر.س</span></div>
+              <div class="summary-row"><span class="muted">رسوم التوصيل</span><span class="num">12 ر.س</span></div>
+              <div class="summary-row" style="border-top:1px dashed var(--border); margin-top:6px; padding-top:10px; font-weight:700;"><span>الإجمالي</span><span class="num" style="color:var(--primary);">153 ر.س</span></div>
+            </div>
+          </div>
+          <div class="bottomsheet">
+            <button class="btn btn-primary" onclick="go('screen-checkout')">إتمام الطلب</button>
+          </div>
+        </div>
+
+        <!-- ======= 11) الدفع ======= -->
+        <div class="screen" id="screen-checkout">
+          <div class="topbar">
+            <div class="iconbtn" onclick="back()">→</div>
+            <h1>إتمام الطلب</h1>
+            <div style="width:38px;"></div>
+          </div>
+          <div class="scroll px">
+            <div class="section-head" style="padding:6px 0 8px;"><h2>عنوان التوصيل</h2><span class="more">تغيير</span></div>
+            <div class="card" style="padding:14px;">
+              <div style="font-size:13px; font-weight:700;">المنزل — حي النرجس</div>
+              <div class="muted" style="font-size:12px; margin-top:4px;">الرياض، طريق الأمير محمد بن سلمان</div>
+            </div>
+
+            <div class="section-head" style="padding:20px 0 8px;"><h2>طريقة الدفع</h2></div>
+            <div class="card" style="padding:14px; display:flex; align-items:center; justify-content:space-between; border-color:var(--primary);">
+              <div style="display:flex; align-items:center; gap:10px;"><span>💳</span><span style="font-size:13px; font-weight:700;">مدى •••• 4471</span></div>
+              <span style="color:var(--primary); font-size:16px;">●</span>
+            </div>
+
+            <div class="card" style="margin-top:20px; padding:14px 16px;">
+              <div class="summary-row"><span class="muted">المجموع الفرعي</span><span class="num">141 ر.س</span></div>
+              <div class="summary-row"><span class="muted">رسوم التوصيل</span><span class="num">12 ر.س</span></div>
+              <div class="summary-row" style="border-top:1px dashed var(--border); margin-top:6px; padding-top:10px; font-weight:700;"><span>الإجمالي</span><span class="num" style="color:var(--primary);">153 ر.س</span></div>
+            </div>
+          </div>
+          <div class="bottomsheet">
+            <button class="btn btn-gold" onclick="go('screen-confirm')">تأكيد الدفع — ١٥٣ ر.س</button>
+          </div>
+        </div>
+
+        <!-- ======= 12) تأكيد الطلب ======= -->
+        <div class="screen" id="screen-confirm">
+          <div class="scroll" style="display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding: 0 30px;">
+            <div class="success-circle"><div class="success-check">✓</div></div>
+            <h1 style="font-size:20px; margin-top:22px;">تم تأكيد طلبك!</h1>
+            <p class="muted" style="font-size:13px; margin-top:8px; line-height:1.7;">طلبك رقم <span class="num" style="color:var(--text); font-weight:700;">ZD-10432</span> بانتظار تجهيز الأسرة المنتجة، وراح توصلك تحديثات فورية.</p>
+            <div class="card" style="width:100%; margin-top:24px; padding:16px; text-align:right;">
+              <div class="summary-row"><span class="muted">المبلغ المدفوع</span><span class="num" style="font-weight:700;">153 ر.س</span></div>
+              <div class="summary-row"><span class="muted">وقت التوصيل المتوقع</span><span>اليوم، ٦:٣٠ م</span></div>
+            </div>
+          </div>
+          <div class="bottomsheet">
+            <button class="btn btn-primary" onclick="go('screen-track')">تتبّع الطلب</button>
+          </div>
+        </div>
+
+        <!-- ======= تتبّع الطلب مباشرة ======= -->
+        <div class="screen" id="screen-track">
+          <div class="topbar">
+            <div class="iconbtn" onclick="back()">→</div>
+            <h1>تتبّع الطلب</h1>
+            <div style="width:38px;"></div>
+          </div>
+          <div class="scroll">
+            <div class="map-mock">
+              <svg viewBox="0 0 335 260" preserveAspectRatio="none">
+                <path id="route-path" d="M 60 210 C 120 170, 140 120, 200 95 S 280 55, 300 40" stroke="#0F6B4F" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" fill="none" opacity="0.55"/>
+              </svg>
+              <div class="map-pin" style="top:220px; right:44px; background:var(--primary);"><span>🏠</span></div>
+              <div class="map-pin" id="store-pin" style="top:52px; right:290px; background:#7A5A9E;"><span>🍰</span></div>
+              <div class="dist-badge" id="store-distance-badge" style="display:none; top:38px; right:225px;">🏠 المتجر يبعد <span class="num" style="font-weight:700;">١.٢ كم</span></div>
+              <div class="driver-dot" style="top:98px; right:150px;">🛵</div>
+            </div>
+            <div id="privacy-note" style="display:none; margin: -8px 18px 14px; font-size:11px; color:var(--text-muted); align-items:center; gap:5px;">🔒 الأسرة اختارت إخفاء موقعها الدقيق لخصوصيتها — تعرض المسافة فقط</div>
+
+            <div class="eta-banner">
+              <div><div class="big">18 دقيقة</div><div class="lbl">الوقت المتوقع للوصول</div></div>
+              <div style="font-size:26px;">🛵</div>
+            </div>
+
+            <div class="card driver-card">
+              <div class="driver-avatar">خ</div>
+              <div style="flex:1;">
+                <div style="font-size:13.5px; font-weight:700;">خالد المطيري</div>
+                <div class="muted" style="font-size:11.5px; margin-top:2px;">دراجة نارية · ABC 4471</div>
+              </div>
+              <div class="driver-actions">
+                <div class="iconbtn">📞</div>
+                <div class="iconbtn">💬</div>
+              </div>
+            </div>
+
+            <div class="timeline">
+              <div class="tstep done">
+                <div class="col"><div class="tdot">✓</div><div class="tline"></div></div>
+                <div class="tbody"><div class="ttitle">تم تأكيد الطلب</div><div class="ttime">٥:٤٢ م</div></div>
+              </div>
+              <div class="tstep done">
+                <div class="col"><div class="tdot">✓</div><div class="tline"></div></div>
+                <div class="tbody"><div class="ttitle">الأسرة تجهّز طلبك</div><div class="ttime">٥:٤٨ م — بيت أم سلطان</div></div>
+              </div>
+              <div class="tstep now">
+                <div class="col"><div class="tdot">🛵</div><div class="tline"></div></div>
+                <div class="tbody"><div class="ttitle">السائق في الطريق إليك</div><div class="ttime">خالد يبعد ١.٢ كم عنك</div></div>
+              </div>
+              <div class="tstep">
+                <div class="col"><div class="tdot"></div></div>
+                <div class="tbody"><div class="ttitle" style="color:var(--text-muted);">تم التوصيل</div><div class="ttime">المتوقع ٦:٣٠ م</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ======= 13) طلباتي ======= -->
+        <div class="screen" id="screen-orders">
+          <div class="scroll">
+            <div class="topbar"><h1 style="width:100%;">طلباتي</h1></div>
+            <div class="px" style="display:flex; flex-direction:column; gap:12px;">
+              <div class="card order-card" style="cursor:pointer;" onclick="go('screen-track')">
+                <div class="order-head">
+                  <span class="num" style="font-size:12px; font-weight:700;">ZD-10432</span>
+                  <span class="status-pill status-progress">قيد التجهيز</span>
+                </div>
+                <div style="font-size:13px;">كيك تمر بالقهوة + قهوة عربية مطحونة</div>
+                <div class="muted" style="font-size:11px;">بيت أم سلطان · اليوم ٦:٣٠ م المتوقع</div>
+                <div style="display:flex; align-items:center; gap:6px; margin-top:4px; color:var(--primary); font-size:11.5px; font-weight:700;">📍 تتبّعي طلبك مباشرة ‹</div>
+              </div>
+              <div class="card order-card">
+                <div class="order-head">
+                  <span class="num" style="font-size:12px; font-weight:700;">ZD-10298</span>
+                  <span class="status-pill status-delivered">تم التوصيل</span>
+                </div>
+                <div style="font-size:13px;">عباءة مطرزة يدوياً</div>
+                <div class="muted" style="font-size:11px;">مشغل نجود · تم التوصيل الأربعاء</div>
+              </div>
+              <div class="card order-card">
+                <div class="order-head">
+                  <span class="num" style="font-size:12px; font-weight:700;">ZD-10177</span>
+                  <span class="status-pill status-delivered">تم التوصيل</span>
+                </div>
+                <div style="font-size:13px;">معجون تمر بالسمسم × 2</div>
+                <div class="muted" style="font-size:11px;">بيت أم سلطان · تم التوصيل الاثنين</div>
+              </div>
+            </div>
+          </div>
+          <div class="tabbar">
+            <div class="tab" onclick="go('screen-home')"><span>🏠</span><span class="tlabel">الرئيسية</span></div>
+            <div class="tab on" onclick="go('screen-orders')"><span>📦</span><span class="tlabel">طلباتي</span></div>
+            <div class="tab" onclick="go('screen-seller')"><span>🏪</span><span class="tlabel">متجري</span></div>
+            <div class="tab" onclick="go('screen-profile')"><span>👤</span><span class="tlabel">حسابي</span></div>
+          </div>
+        </div>
+
+        <!-- ======= 14) لوحة البائع (متجري) ======= -->
+        <div class="screen" id="screen-seller">
+          <div class="scroll">
+            <div class="topbar">
+              <h1 style="width:100%;">متجري</h1>
+              <div class="iconbtn" onclick="go('screen-addproduct')">+</div>
+            </div>
+            <div class="px" style="display:flex; gap:10px;">
+              <div class="card stat-box"><div class="v">3,240</div><div class="l">مبيعات هذا الشهر (ر.س)</div></div>
+              <div class="card stat-box"><div class="v">27</div><div class="l">طلب هذا الشهر</div></div>
+              <div class="card stat-box"><div class="v">4.9</div><div class="l">تقييم المتجر</div></div>
+            </div>
+
+            <div class="section-head" style="padding-top:20px;"><h2>طلبات جديدة</h2><span class="more">عرض الكل</span></div>
+            <div class="px">
+              <div class="card order-card" style="margin-bottom:10px;">
+                <div class="order-head">
+                  <span class="num" style="font-size:12px; font-weight:700;">ZD-10432</span>
+                  <span class="status-pill status-progress">جديد</span>
+                </div>
+                <div style="font-size:13px;">كيك تمر بالقهوة — طلب سارة العتيبي</div>
+              </div>
+            </div>
+
+            <div class="section-head"><h2>منتجاتي</h2></div>
+            <div class="px" style="display:flex; flex-direction:column; gap:10px; padding-bottom:16px;">
+              <div class="card myproduct-row">
+                <div class="cart-thumb" style="background:var(--primary-tint);">🍰</div>
+                <div style="flex:1;">
+                  <div style="font-size:13px; font-weight:700;">كيك تمر بالقهوة</div>
+                  <div class="price" style="font-size:12px; margin-top:2px;">65 ر.س</div>
+                </div>
+                <div class="toggle on" onclick="this.classList.toggle('on')"><div class="dotb"></div></div>
+              </div>
+              <div class="card myproduct-row">
+                <div class="cart-thumb" style="background:var(--gold-tint);">🥐</div>
+                <div style="flex:1;">
+                  <div style="font-size:13px; font-weight:700;">معجنات جبن وزعتر</div>
+                  <div class="price" style="font-size:12px; margin-top:2px;">45 ر.س</div>
+                </div>
+                <div class="toggle on" onclick="this.classList.toggle('on')"><div class="dotb"></div></div>
+              </div>
+              <div class="card myproduct-row">
+                <div class="cart-thumb" style="background:#F1EBF7;">🧁</div>
+                <div style="flex:1;">
+                  <div style="font-size:13px; font-weight:700;">كب كيك (طقم ٦)</div>
+                  <div class="price" style="font-size:12px; margin-top:2px;">50 ر.س</div>
+                </div>
+                <div class="toggle" onclick="this.classList.toggle('on')"><div class="dotb"></div></div>
+              </div>
+            </div>
+
+            <div class="section-head"><h2>خصوصية الموقع أثناء التوصيل</h2></div>
+            <div class="px" style="padding-bottom:20px;">
+              <div class="card" style="padding:14px;">
+                <div style="display:flex; align-items:flex-start; gap:12px;">
+                  <div class="menu-ic" style="background:var(--gold-tint); color:var(--gold);">📍</div>
+                  <div style="flex:1;">
+                    <div style="font-size:13px; font-weight:700;">إظهار موقع متجري الدقيق للعميل</div>
+                    <p class="muted" style="font-size:11.5px; margin-top:5px; line-height:1.7;">عند التفعيل، يشوف العميل موقعك بالضبط على الخريطة أثناء التوصيل. عند الإيقاف، يشوف فقط المسافة التقريبية (مثال: "يبعد عنك ١.٢ كم") دون تحديد موقع منزلك.</p>
+                  </div>
+                  <div class="toggle on" id="privacy-toggle" onclick="toggleSellerPrivacy(this)"><div class="dotb"></div></div>
+                </div>
+                <div id="privacy-status" style="margin-top:12px; padding-top:12px; border-top:1px dashed var(--border); font-size:11.5px; color:var(--primary); font-weight:700; display:flex; align-items:center; gap:6px;">
+                  ✓ العميل يشوف موقعك الدقيق حالياً على الخريطة
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tabbar">
+            <div class="tab" onclick="go('screen-home')"><span>🏠</span><span class="tlabel">الرئيسية</span></div>
+            <div class="tab" onclick="go('screen-orders')"><span>📦</span><span class="tlabel">طلباتي</span></div>
+            <div class="tab on" onclick="go('screen-seller')"><span>🏪</span><span class="tlabel">متجري</span></div>
+            <div class="tab" onclick="go('screen-profile')"><span>👤</span><span class="tlabel">حسابي</span></div>
+          </div>
+        </div>
+
+        <!-- ======= 15) إضافة منتج ======= -->
+        <div class="screen" id="screen-addproduct">
+          <div class="topbar">
+            <div class="iconbtn" onclick="back()">→</div>
+            <h1>إضافة منتج</h1>
+            <div style="width:38px;"></div>
+          </div>
+          <div class="scroll px">
+            <div style="width:100%; height:130px; border-radius:16px; border:1.5px dashed var(--border); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; margin-bottom:18px;">
+              <span style="font-size:24px;">📷</span>
+              <span class="muted" style="font-size:12px;">أضيفي صورة المنتج</span>
+            </div>
+            <div class="field"><input placeholder="اسم المنتج" /></div>
+            <div class="field"><input placeholder="السعر (ر.س)" inputmode="numeric" /></div>
+            <div class="field" style="align-items:flex-start; padding-top:14px;"><input placeholder="وصف مختصر للمنتج" style="height:60px;" /></div>
+          </div>
+          <div class="bottomsheet">
+            <button class="btn btn-primary" onclick="back()">نشر المنتج</button>
+          </div>
+        </div>
+
+        <!-- ======= 16) الحساب ======= -->
+        <div class="screen" id="screen-profile">
+          <div class="scroll">
+            <div class="topbar"><h1 style="width:100%;">حسابي</h1></div>
+            <div class="profile-head">
+              <div class="avatar-lg">س</div>
+              <div>
+                <div style="font-size:15px; font-weight:700;">سارة العتيبي</div>
+                <div class="verified">✓ حساب موثّق</div>
+              </div>
+            </div>
+            <div class="card" style="margin:0 18px 18px;">
+              <div class="menu-row"><div class="left"><div class="menu-ic">📍</div>عناويني</div><span class="muted">›</span></div>
+              <div class="menu-row"><div class="left"><div class="menu-ic">💳</div>وسائل الدفع</div><span class="muted">›</span></div>
+              <div class="menu-row"><div class="left"><div class="menu-ic">🔔</div>الإشعارات</div><span class="muted">›</span></div>
+              <div class="menu-row" style="border-bottom:none;"><div class="left"><div class="menu-ic">🎧</div>الدعم والمساعدة</div><span class="muted">›</span></div>
+            </div>
+            <div class="card" style="margin:0 18px 18px;">
+              <div class="menu-row" style="border-bottom:none;"><div class="left"><div class="menu-ic">🏪</div>لوحة المتجر (وضع البائعة)</div><span class="muted">›</span></div>
+            </div>
+          </div>
+          <div class="tabbar">
+            <div class="tab" onclick="go('screen-home')"><span>🏠</span><span class="tlabel">الرئيسية</span></div>
+            <div class="tab" onclick="go('screen-orders')"><span>📦</span><span class="tlabel">طلباتي</span></div>
+            <div class="tab" onclick="go('screen-seller')"><span>🏪</span><span class="tlabel">متجري</span></div>
+            <div class="tab on" onclick="go('screen-profile')"><span>👤</span><span class="tlabel">حسابي</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="devtools">
+    <button class="devbtn" onclick="go('screen-splash')">سبلاش</button>
+    <button class="devbtn" onclick="go('screen-ob1')">تعريف</button>
+    <button class="devbtn" onclick="go('screen-login')">دخول</button>
+    <button class="devbtn" onclick="go('screen-home')">الرئيسية</button>
+    <button class="devbtn" onclick="go('screen-store')">متجر أسرة</button>
+    <button class="devbtn" onclick="go('screen-product')">منتج</button>
+    <button class="devbtn" onclick="go('screen-cart')">السلة</button>
+    <button class="devbtn" onclick="go('screen-checkout')">الدفع</button>
+    <button class="devbtn" onclick="go('screen-track')">تتبّع الطلب</button>
+    <button class="devbtn" onclick="go('screen-orders')">طلباتي</button>
+    <button class="devbtn" onclick="go('screen-seller')">لوحة البائعة</button>
+    <button class="devbtn" onclick="go('screen-profile')">حسابي</button>
+  </div>
+</div>
+
+<!-- ملاحة سريعة للجوال (تظهر فقط على شاشة جوال فعلية) -->
+<button class="nav-fab" onclick="document.getElementById('mobile-nav').classList.toggle('open')">☰</button>
+<div class="nav-panel" id="mobile-nav">
+  <button class="devbtn" onclick="go('screen-home')">الرئيسية</button>
+  <button class="devbtn" onclick="go('screen-store')">متجر أسرة</button>
+  <button class="devbtn" onclick="go('screen-product')">منتج</button>
+  <button class="devbtn" onclick="go('screen-cart')">السلة</button>
+  <button class="devbtn" onclick="go('screen-checkout')">الدفع</button>
+  <button class="devbtn" onclick="go('screen-track')">تتبّع الطلب</button>
+  <button class="devbtn" onclick="go('screen-orders')">طلباتي</button>
+  <button class="devbtn" onclick="go('screen-seller')">لوحة البائعة</button>
+  <button class="devbtn" onclick="go('screen-profile')">حسابي</button>
+</div>
+
+<script>
+  let history_ = ['screen-splash'];
+  let cartCount = 0;
+  let qty = 1;
+  const unitPrice = 65;
+
+  function go(id){
+    const cur = document.querySelector('.screen.active');
+    if(cur) cur.classList.remove('active');
+    document.getElementById(id).classList.add('active');
+    if(history_[history_.length-1] !== id) history_.push(id);
+  }
+  function back(){
+    if(history_.length > 1){
+      history_.pop();
+      const prev = history_[history_.length-1];
+      document.querySelector('.screen.active').classList.remove('active');
+      document.getElementById(prev).classList.add('active');
+    }
+  }
+  function startOtp(){ go('screen-otp'); }
+
+  // ---------- خصوصية موقع الأسرة المنتجة ----------
+  let sellerShowLocation = true;
+  function toggleSellerPrivacy(el){
+    el.classList.toggle('on');
+    sellerShowLocation = el.classList.contains('on');
+    const statusEl = document.getElementById('privacy-status');
+    if(sellerShowLocation){
+      statusEl.innerHTML = '✓ العميل يشوف موقعك الدقيق حالياً على الخريطة';
+      statusEl.style.color = 'var(--primary)';
+    } else {
+      statusEl.innerHTML = '🔒 العميل يشوف المسافة فقط (مثال: يبعد ١.٢ كم) — موقعك الدقيق مخفي';
+      statusEl.style.color = 'var(--gold)';
+    }
+    applyTrackPrivacy();
+  }
+  function applyTrackPrivacy(){
+    const pin = document.getElementById('store-pin');
+    const badge = document.getElementById('store-distance-badge');
+    const route = document.getElementById('route-path');
+    const note = document.getElementById('privacy-note');
+    if(!pin || !badge) return;
+    if(sellerShowLocation){
+      pin.style.display = 'flex';
+      badge.style.display = 'none';
+      if(route) route.style.display = '';
+      if(note) note.style.display = 'none';
+    } else {
+      pin.style.display = 'none';
+      badge.style.display = 'flex';
+      if(route) route.style.display = 'none';
+      if(note) note.style.display = 'flex';
+    }
+  }
+
+  function addToCart(){
+    cartCount += 1;
+    document.getElementById('cart-badge-home').textContent = cartCount;
+    document.getElementById('cart-badge-store').textContent = cartCount;
+  }
+
+  function stepQty(d){
+    qty = Math.max(1, qty + d);
+    document.getElementById('pqty').textContent = qty;
+    document.getElementById('ptotal').textContent = (qty * unitPrice) + ' ر.س';
+  }
+
+  // سبلاش تلقائي → تعريف
+  setTimeout(()=>{ if(document.getElementById('screen-splash').classList.contains('active')) go('screen-ob1'); }, 1800);
+  applyTrackPrivacy();
+</script>
+</body>
+</html>
